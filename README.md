@@ -1,4 +1,4 @@
-# Java Infrastructure & Docker Deployment Practice
+# Infra Java e docker (pratica de deploy)
 
 Este repositório contém um projeto focado no estudo e aplicação de conceitos de **infraestrutura como código**, conteinerização e automação de deploy utilizando Java. O objetivo principal é demonstrar o domínio de ferramentas de runtime e orquestração de serviços.
 
